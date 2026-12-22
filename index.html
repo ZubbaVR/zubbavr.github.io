@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Zubba VR</title>
-<meta name="claude:search" content="Website for Zubba, a VR game for Meta Quest 3 and 3S where a legless creature moves by pushing off the ground with its hands. The page shows game screenshots, features, a download button for the game file and step-by-step install instructions. It looks like a dark industrial facility with concrete, hazard stripes and glowing green buttons, like a game landing page.">
+<meta name="claude:search" content="Website for Zubba, a VR game for Meta Quest 3 and 3S where a legless creature moves by pushing off the ground with its hands. It can be played online with up to 20 players and voice chat. The page shows game screenshots, features, a download button for the game file and step-by-step install instructions. It looks like a dark industrial facility with concrete, hazard stripes and glowing green buttons, like a game landing page.">
 <meta name="description" content="Zubba: a hands-only VR monster escape game for Meta Quest 3 and Quest 3S.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -137,7 +137,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
       </a>
       <a class="btn ghost" href="#download">How to install</a>
     </div>
-    <p class="meta"><span class="chip">Meta Quest 3</span><span class="chip">Meta Quest 3S</span><span class="chip">Free</span><span class="chip">VR only</span></p>
+    <p class="meta"><span class="chip">Meta Quest 3</span><span class="chip">Meta Quest 3S</span><span class="chip">Free</span><span class="chip">Online, up to 20 players</span><span class="chip">Voice chat</span><span class="chip">VR only</span></p>
   </div>
 </header>
 <div class="hazard" aria-hidden="true"></div>
@@ -189,7 +189,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
         </a>
         <dl>
           <dt>Headsets</dt><dd>Meta Quest 3, Meta Quest 3S</dd>
-          <dt>File</dt><dd>Zubba.apk v1.4 (about 72 MB)</dd>
+          <dt>File</dt><dd>Zubba.apk v1.5 (about 72 MB)</dd>
           <dt>Price</dt><dd>Free</dd>
           <dt>Needs</dt><dd>A PC, a USB-C cable and SideQuest</dd>
         </dl>
@@ -225,7 +225,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
     ["door.jpg", "Hand-press doors", "Put your hand on the green button to open or close a door. Doors slide into the wall. Don't get caught underneath one."],
     ["facility.jpg", "A big facility", "Explore halls, pipes and rooms across a map big enough to get lost in, but not too big."],
     ["player.png", "Rip off your arms", "Grab your own arm and pull it off. Yes, really. Rip off your head and you're dead."],
-    ["loading.jpg", "Built for Quest", "Made to run smoothly on Quest 3 and 3S. No PC needed once it's installed."]
+    ["loading.jpg", "Play online", "Start the game and you jump straight into a public game with up to 20 players. Talk to anyone near you with voice chat, or make a private room with a 4-digit code for your friends."]
   ];
   document.getElementById("feat").innerHTML = feats.map(([img, t, d]) =>
     `<article class="card"><div class="pic${img === "player.png" ? " cut" : ""}" style="background-image:url(screenshots/${img})" role="img" aria-label="${t}"></div><div class="txt"><h3>${t}</h3><p>${d}</p></div></article>`).join("");
@@ -259,6 +259,8 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
     ["Can I install it straight from the headset's browser?", "Not easily. Meta only lets you add games from outside its store with Developer Mode, so SideQuest on a PC is the simple way."],
     ["Does it work on Quest 2 or Quest Pro?", "Zubba is made and tested for Quest 3 and Quest 3S. Other headsets aren't supported."],
     ["Do I need a PC to play?", "Only to install it. After that, Zubba runs on the headset by itself."],
+    ["How do I play with friends?", "Everyone joins a public game automatically. To play only with friends, one of you makes a private room at the lobby board and shares the 4-digit code; the others type it in. You need an internet connection to play online."],
+    ["Why does it ask for my microphone?", "That's for voice chat, so players near you can hear you."],
     ["How do I move?", "Put your hands on the ground or a wall and push. Swing your arms to fling yourself. There's no joystick movement."],
     ["Is it safe for my headset?", "Yes. Developer Mode is a normal Meta feature, and you can switch it off again later. Play in a clear space, because you'll be swinging your arms a lot."]
   ];
