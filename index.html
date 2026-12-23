@@ -44,7 +44,7 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 
 /* hero */
 .hero{position:relative;background:var(--deep);overflow:hidden}
-.hero .shot{position:absolute;inset:0;background:#0d0e0f center/cover no-repeat url(screenshots/loading.jpg?v=1180)}
+.hero .shot{position:absolute;inset:0;background:#0d0e0f center/cover no-repeat url(screenshots/loading.jpg?v=1181)}
 .hero .shot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,14,15,.95) 0%,rgba(13,14,15,.75) 42%,rgba(13,14,15,.05) 80%),linear-gradient(0deg,var(--deep) 0%,transparent 30%)}
 .hero .wrap{position:relative;min-height:min(84vh,760px);display:grid;align-content:center;padding:clamp(48px,8vw,110px) max(5vw,16px)}
 .hero h1{font-size:clamp(64px,12vw,150px);margin:0;color:var(--ink);text-shadow:0 6px 0 #000}
@@ -61,12 +61,12 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 .card .txt{padding:18px 20px 20px}
 .card p{color:var(--dim);margin:0}
 .card .pic.cut{background-color:#4a5056;background-size:contain;background-image:radial-gradient(circle at 50% 60%,#6b737a,#3a3e42) !important}
-.card .pic.cut::before{content:"";display:block;height:100%;background:center/contain no-repeat url(screenshots/player.png?v=1180)}
+.card .pic.cut::before{content:"";display:block;height:100%;background:center/contain no-repeat url(screenshots/player.png?v=1181)}
 
 /* monsters band */
 .danger{background:#1a1212;position:relative}
 .danger .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.danger .big{border-radius:14px;aspect-ratio:16/10;background:#0c0808 center/cover no-repeat url(screenshots/creeper.jpg?v=1180);box-shadow:0 0 0 1px #3b2222,0 20px 60px rgba(224,65,58,.18)}
+.danger .big{border-radius:14px;aspect-ratio:16/10;background:#0c0808 center/cover no-repeat url(screenshots/creeper.jpg?v=1181);box-shadow:0 0 0 1px #3b2222,0 20px 60px rgba(224,65,58,.18)}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
 .stat{border-top:3px solid var(--red);padding-top:10px}
 .stat b{display:block;font-family:Bungee,Impact,sans-serif;font-size:clamp(30px,4vw,44px);font-weight:400;line-height:1}
@@ -219,14 +219,15 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
 <script>
 {
   const feats = [
-    ["lobby.jpg", "Lobby and safe zone", "Start in the lobby. Nothing can hurt you in the safe zone, so it's where you catch your breath. Meet your friends in the hang-out corner, or grab the camera off its stand to take photos, flip it to face you, zoom, or have it follow you."],
+    ["lobby.jpg", "Lobby and safe zone", "Start in the lobby. Nothing can hurt you in the safe zone, so it's where you catch your breath. Meet your friends in the hang-out corner."],
+    ["camera.jpg", "Lobby camera", "Grab the camera off its stand and take it anywhere. Let go and it hangs in the air. Take photos, flip it to face you, zoom, or have it follow you.", "A camera on a tripod in the purple lobby"],
     ["cosmetics.jpg", "Cosmetics shop", "29 cosmetics to collect. Touch one you own on the low screen to put it on, and wear 1 on your head, 1 on your face and 1 on your body at the same time. Then check yourself out in the big mirror."],
     ["door.jpg", "Hand-press doors", "Put your hand on the green button to open or close a door. Doors slide into the wall. Don't get caught underneath one."],
     ["facility.jpg", "A big facility", "Explore halls, pipes and rooms across a map big enough to get lost in, but not too big."],
     ["zubba.jpg", "Meet Zubba", "Short purple fur, big eyes, and no legs. Your hands have two fingers and a thumb that curl just like yours: grip, trigger and A/X make a fist."],
     ["player.png", "Rip off your arms", "Grab your own arm and pull it off. Yes, really. Your shoulder stretches before it tears. Rip off your head and your spine comes with it, and you're dead. Too much? Turn gore off in the menu."],
-    ["frontdoor.jpg", "Mode: House Break-In", "For 1 to 5 players, all on the same team. Something called the SLINK wants to get in! You get 30 seconds to pull every window and door shut and lock it, then survive 5 minutes. If it starts crawling in, slap it back out, then shut and lock up again. If it gets inside, one grab and you're dead.", "The front door of the house, number 13"],
-    ["backrooms.jpg", "Mode: The Mimic", "For 1 or more players. You're lost in the Backrooms, and one of your friends is not your friend. The MIMIC looks and moves like them, and repeats things they said. Then it turns into a monster. Find the video tapes, put them in the old television, and get in the lift to escape.", "A yellow Backrooms room with an old television and a lift"],
+    ["slink.jpg", "Mode: House Break-In", "For 1 to 5 players, all on the same team. Something called the SLINK wants to get in! You get 30 seconds to pull every window and door shut and lock it, then survive 5 minutes. If it starts crawling in, slap it back out, then shut and lock up again. If it gets inside, one grab and you're dead.", "The Slink, a thin dark monster with red hands, standing in a doorway of the house"],
+    ["mimic.jpg", "Mode: The Mimic", "For 1 or more players. You're lost in the Backrooms, and one of your friends is not your friend. The MIMIC looks and moves like them, and repeats things they said. Then it turns into a monster. Find the video tapes, put them in the old television, and get in the lift to escape.", "The Mimic roaring with its arms up in the yellow Backrooms"],
     ["limbthief.jpg", "Mode: Limb Thief", "For 2 or more players. You start with no arms! Find loose ones and stick them on, or pull them off someone else. Have both arms when time runs out to win.", "A Zubba with no arms at the carnival"],
     ["nightshift.jpg", "Mode: Night Shift", "For 1 or more players. Survive 5 nights in the facility, with more and faster monsters each time. Between nights, spend your BYTES on shock sticks, fire axes and door locks.", "The Night Shift board in the lobby, showing Night 1 of 5"],
     ["crypt.jpg", "Be the monster", "Press PLAY on the lobby sign to enter the torch-lit crypt. Stand on a pad to vote for FOREST, CARNIVAL, GRAVEYARD or MALL, and pick 1 MONSTER, 2 MONSTERS or SHAPESHIFTER. Monsters can grab, carry and throw you, rip you in half with two hands, or tear your stomach open. Survive 3 minutes to win."],
@@ -241,10 +242,14 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
     ["talking.jpg", "Play online", "Start the game and you jump straight into a public game with up to 20 players. Talk to anyone near you with voice chat, and your mouth opens as you speak. The louder you are, the wider it goes! You can also type a room code to play with just your friends."]
   ];
   document.getElementById("feat").innerHTML = feats.map(([img, t, d, alt]) =>
-    `<article class="card"><div class="pic${img === "player.png" ? " cut" : ""}" style="background-image:url(screenshots/${img}?v=1180)" role="img" aria-label="${alt || t}"></div><div class="txt"><h3>${t}</h3><p>${d}</p></div></article>`).join("");
+    `<article class="card"><div class="pic${img === "player.png" ? " cut" : ""}" style="background-image:url(screenshots/${img}?v=1181)" role="img" aria-label="${alt || t}"></div><div class="txt"><h3>${t}</h3><p>${d}</p></div></article>`).join("");
 
   const shots = [
     ["facility.jpg", "The facility"],
+    ["gamemodes.jpg", "The GAME MODES sign in the lobby"],
+    ["mimic.jpg", "The Mimic"],
+    ["backrooms.jpg", "The Mimic: the Backrooms"],
+    ["slink.jpg", "House Break-In: the Slink"],
 
 
 
@@ -259,10 +264,14 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
     ["bridge.jpg", "Forest map: the bridge and cabin"],
     ["graveyard.jpg", "Graveyard map"],
     ["church.jpg", "Graveyard map: inside the ruined church"],
+    ["mall.jpg", "Mall map"],
     ["creeper.jpg", "Creeper on the hunt"],
 ["butcher.jpg", "Butcher"],
 ["longjaw.jpg", "Longjaw"],
 ["weeper.jpg", "Weeper"],
+    ["skitter.jpg", "Skitter"],
+    ["plucker.jpg", "Plucker"],
+    ["impaler.jpg", "Impaler"],
     ["monster.jpg", "The four monsters you can play as"],
     ["classic.jpg", "Classic"],
     ["ripper.jpg", "Ripper"],
@@ -275,13 +284,14 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
     ["door.jpg", "A door and its green button"],
     ["lobby.jpg", "The lobby"],
     ["hangout.jpg", "The hang-out corner"],
+    ["camera.jpg", "The lobby camera"],
     ["cosmetics.jpg", "The cosmetics shop"],
     ["mirror.jpg", "Trying on a pirate hat in the mirror"],
     ["loading.jpg", "The loading screen"]
   ];
   const strip = document.getElementById("strip");
   strip.innerHTML = shots.map(([img, c, alt]) =>
-    `<figure><div class="ph" style="background-image:url(screenshots/${img}?v=1180)" role="img" aria-label="${alt || c}"></div><figcaption>${c}</figcaption></figure>`).join("");
+    `<figure><div class="ph" style="background-image:url(screenshots/${img}?v=1181)" role="img" aria-label="${alt || c}"></div><figcaption>${c}</figcaption></figure>`).join("");
   const step = d => { const f = strip.querySelector("figure"); strip.scrollBy({ left: d * (f.offsetWidth + 16), behavior: "smooth" }); };
   document.getElementById("prev").addEventListener("click", () => step(-1));
   document.getElementById("next").addEventListener("click", () => step(1));
