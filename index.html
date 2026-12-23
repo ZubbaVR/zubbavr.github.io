@@ -44,7 +44,7 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 
 /* hero */
 .hero{position:relative;background:var(--deep);overflow:hidden}
-.hero .shot{position:absolute;inset:0;background:#0d0e0f center/cover no-repeat url(screenshots/loading.jpg?v=1170)}
+.hero .shot{position:absolute;inset:0;background:#0d0e0f center/cover no-repeat url(screenshots/loading.jpg?v=1180)}
 .hero .shot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,14,15,.95) 0%,rgba(13,14,15,.75) 42%,rgba(13,14,15,.05) 80%),linear-gradient(0deg,var(--deep) 0%,transparent 30%)}
 .hero .wrap{position:relative;min-height:min(84vh,760px);display:grid;align-content:center;padding:clamp(48px,8vw,110px) max(5vw,16px)}
 .hero h1{font-size:clamp(64px,12vw,150px);margin:0;color:var(--ink);text-shadow:0 6px 0 #000}
@@ -61,12 +61,12 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 .card .txt{padding:18px 20px 20px}
 .card p{color:var(--dim);margin:0}
 .card .pic.cut{background-color:#4a5056;background-size:contain;background-image:radial-gradient(circle at 50% 60%,#6b737a,#3a3e42) !important}
-.card .pic.cut::before{content:"";display:block;height:100%;background:center/contain no-repeat url(screenshots/player.png?v=1170)}
+.card .pic.cut::before{content:"";display:block;height:100%;background:center/contain no-repeat url(screenshots/player.png?v=1180)}
 
 /* monsters band */
 .danger{background:#1a1212;position:relative}
 .danger .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.danger .big{border-radius:14px;aspect-ratio:16/10;background:#0c0808 center/cover no-repeat url(screenshots/creeper.jpg?v=1170);box-shadow:0 0 0 1px #3b2222,0 20px 60px rgba(224,65,58,.18)}
+.danger .big{border-radius:14px;aspect-ratio:16/10;background:#0c0808 center/cover no-repeat url(screenshots/creeper.jpg?v=1180);box-shadow:0 0 0 1px #3b2222,0 20px 60px rgba(224,65,58,.18)}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
 .stat{border-top:3px solid var(--red);padding-top:10px}
 .stat b{display:block;font-family:Bungee,Impact,sans-serif;font-size:clamp(30px,4vw,44px);font-weight:400;line-height:1}
@@ -154,12 +154,12 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
   <div class="wrap">
     <div class="big" role="img" aria-label="A Zubba monster walking through the facility"></div>
     <div>
-      <h2>They walk on their arms too</h2>
-      <p>Creeper, Butcher, Longjaw, Skitter and Weeper stalk the halls on two huge, bloody-clawed arms. Keep moving, stay out of reach, and get back to the safe zone in the lobby. If one catches you, it grabs you and rips you apart. In Be the Monster mode you can unlock and play as three more: Ripper, Digger and Crusher.</p>
+      <h2>Something is hunting you</h2>
+      <p>Creeper, Butcher, Longjaw, Skitter and Weeper stalk the halls on two huge, bloody-clawed arms. Two new ones have joined them: the Plucker slowly pulls your head off, and the Impaler walks on two legs with a long spike in its hand. Keep moving, stay out of reach, and get back to the safe zone in the lobby. If one catches you, it grabs you and rips you apart. The Slink and the Mimic wait for you in their own game modes. In Be the Monster mode you can unlock and play as three more: Ripper, Digger and Crusher.</p>
       <div class="stats">
-        <div class="stat"><b>8</b><span>monsters</span></div>
+        <div class="stat"><b>12</b><span>monsters</span></div>
         <div class="stat"><b>1</b><span>safe zone</span></div>
-        <div class="stat"><b>0</b><span>legs</span></div>
+        <div class="stat"><b>0</b><span>legs for you</span></div>
       </div>
     </div>
   </div>
@@ -189,7 +189,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
         </a>
         <dl>
           <dt>Headsets</dt><dd>Meta Quest 3, Meta Quest 3S</dd>
-          <dt>File</dt><dd>Zubba.apk v1.17 (about 218 MB)</dd>
+          <dt>File</dt><dd>Zubba.apk v1.18 (about 266 MB)</dd>
           <dt>Price</dt><dd>Free</dd>
           <dt>Needs</dt><dd>Just your Quest and Wi-Fi</dd>
         </dl>
@@ -219,19 +219,21 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
 <script>
 {
   const feats = [
-    ["lobby.jpg", "Lobby and safe zone", "Start in the lobby. Nothing can hurt you in the safe zone, so it's where you catch your breath. Meet your friends in the hang-out corner."],
+    ["lobby.jpg", "Lobby and safe zone", "Start in the lobby. Nothing can hurt you in the safe zone, so it's where you catch your breath. Meet your friends in the hang-out corner, or grab the camera off its stand to take photos, flip it to face you, zoom, or have it follow you."],
     ["cosmetics.jpg", "Cosmetics shop", "29 cosmetics to collect. Touch one you own on the low screen to put it on, and wear 1 on your head, 1 on your face and 1 on your body at the same time. Then check yourself out in the big mirror."],
     ["door.jpg", "Hand-press doors", "Put your hand on the green button to open or close a door. Doors slide into the wall. Don't get caught underneath one."],
     ["facility.jpg", "A big facility", "Explore halls, pipes and rooms across a map big enough to get lost in, but not too big."],
     ["zubba.jpg", "Meet Zubba", "Short purple fur, big eyes, and no legs. Your hands have two fingers and a thumb that curl just like yours: grip, trigger and A/X make a fist."],
     ["player.png", "Rip off your arms", "Grab your own arm and pull it off. Yes, really. Your shoulder stretches before it tears. Rip off your head and your spine comes with it, and you're dead. Too much? Turn gore off in the menu."],
-    ["burglars.jpg", "Mode: House Break-In", "2 survivors against 3 burglars, for up to 5 players. You get 30 seconds to lock every door and window, then survive 5 minutes. Lock up again when a burglar picks a lock, and if they get in, fight back with a pan, rolling pin, bat, crowbar or axe. The game plays any missing burglars, so you can even play alone.", "Burglars in striped shirts picking the lock on a house window"],
+    ["frontdoor.jpg", "Mode: House Break-In", "For 1 to 5 players, all on the same team. Something called the SLINK wants to get in! You get 30 seconds to pull every window and door shut and lock it, then survive 5 minutes. If it starts crawling in, slap it back out, then shut and lock up again. If it gets inside, one grab and you're dead.", "The front door of the house, number 13"],
+    ["backrooms.jpg", "Mode: The Mimic", "For 1 or more players. You're lost in the Backrooms, and one of your friends is not your friend. The MIMIC looks and moves like them, and repeats things they said. Then it turns into a monster. Find the video tapes, put them in the old television, and get in the lift to escape.", "A yellow Backrooms room with an old television and a lift"],
     ["limbthief.jpg", "Mode: Limb Thief", "For 2 or more players. You start with no arms! Find loose ones and stick them on, or pull them off someone else. Have both arms when time runs out to win.", "A Zubba with no arms at the carnival"],
     ["nightshift.jpg", "Mode: Night Shift", "For 1 or more players. Survive 5 nights in the facility, with more and faster monsters each time. Between nights, spend your BYTES on shock sticks, fire axes and door locks.", "The Night Shift board in the lobby, showing Night 1 of 5"],
-    ["crypt.jpg", "Be the monster", "Press PLAY on the lobby sign to enter the torch-lit crypt. Stand on a pad to vote for FOREST, CARNIVAL or GRAVEYARD, and pick 1 MONSTER, 2 MONSTERS or SHAPESHIFTER. Monsters can grab, carry and throw you, or rip you in half with two hands. Survive 3 minutes to win."],
+    ["crypt.jpg", "Be the monster", "Press PLAY on the lobby sign to enter the torch-lit crypt. Stand on a pad to vote for FOREST, CARNIVAL, GRAVEYARD or MALL, and pick 1 MONSTER, 2 MONSTERS or SHAPESHIFTER. Monsters can grab, carry and throw you, rip you in half with two hands, or tear your stomach open. Survive 3 minutes to win."],
     ["carnival.jpg", "Map: Carnival", "A spooky fair at night, with a big top, carousel, Ferris wheel, roller coaster, bumper cars and a clown fun house. Don't trust the clown.", "A carnival at night with a big top tent, a carousel and a Ferris wheel"],
     ["forest.jpg", "Map: Forest", "Hide around the campsite, the cabin and the lookout tower, or run for it across the bridge.", "A dark forest campsite with tents around a fire"],
     ["graveyard.jpg", "Map: Graveyard", "Sneak between the graves, past tombs with green fire, and into the ruined church.", "A ruined church with a round stained-glass window behind old graves"],
+    ["mall.jpg", "Map: Mall", "Hide in a dark, closed-down shopping mall with a fountain, a food court, a toy shop and an arcade.", "A dark empty shopping mall with a fountain and escalators"],
     ["monster.jpg", "Unlock new monsters", "Play as RIPPER (chainsaw hand), DIGGER (pickaxe arm) or CRUSHER (giant stone block hand). Unlock them, then press PLAY AS in the crypt."],
     ["mines.jpg", "The mines", "Explore huge crystal caves. Get your first pickaxe free at the touch-screen shop, then mine gold and rare DIAMOND. Throw your ores into the grinder pit for BYTES, and spend them on levels, backpacks and dynamite. At level 10 a big door opens to an even bigger cave with emeralds and rare red ZUBBARITE. Monsters can't follow you into the mines.", "A big cave with glowing crystals, a mine cart on rails and the level 10 door at the back"],
     ["menu.jpg", "Mute, block and report", "Press the menu button (three lines) to open the game menu. Mute, block or report anyone in your game, and turn gore on or off. Blocked players stay blocked, and their names are hidden."],
@@ -239,13 +241,13 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
     ["talking.jpg", "Play online", "Start the game and you jump straight into a public game with up to 20 players. Talk to anyone near you with voice chat, and your mouth opens as you speak. The louder you are, the wider it goes! You can also type a room code to play with just your friends."]
   ];
   document.getElementById("feat").innerHTML = feats.map(([img, t, d, alt]) =>
-    `<article class="card"><div class="pic${img === "player.png" ? " cut" : ""}" style="background-image:url(screenshots/${img}?v=1170)" role="img" aria-label="${alt || t}"></div><div class="txt"><h3>${t}</h3><p>${d}</p></div></article>`).join("");
+    `<article class="card"><div class="pic${img === "player.png" ? " cut" : ""}" style="background-image:url(screenshots/${img}?v=1180)" role="img" aria-label="${alt || t}"></div><div class="txt"><h3>${t}</h3><p>${d}</p></div></article>`).join("");
 
   const shots = [
     ["facility.jpg", "The facility"],
-    ["gamemodes.jpg", "The GAME MODES sign in the lobby"],
-    ["burglars.jpg", "House Break-In: burglars picking a lock"],
-    ["breakin.jpg", "House Break-In: a burglar climbing in"],
+
+
+
 ["frontdoor.jpg", "House Break-In: the front door"],
     ["living.jpg", "House Break-In: the living room"],
     ["kitchen.jpg", "House Break-In: the kitchen"],
@@ -279,7 +281,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
   ];
   const strip = document.getElementById("strip");
   strip.innerHTML = shots.map(([img, c, alt]) =>
-    `<figure><div class="ph" style="background-image:url(screenshots/${img}?v=1170)" role="img" aria-label="${alt || c}"></div><figcaption>${c}</figcaption></figure>`).join("");
+    `<figure><div class="ph" style="background-image:url(screenshots/${img}?v=1180)" role="img" aria-label="${alt || c}"></div><figcaption>${c}</figcaption></figure>`).join("");
   const step = d => { const f = strip.querySelector("figure"); strip.scrollBy({ left: d * (f.offsetWidth + 16), behavior: "smooth" }); };
   document.getElementById("prev").addEventListener("click", () => step(-1));
   document.getElementById("next").addEventListener("click", () => step(1));
@@ -302,11 +304,11 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
     ["Does it work on Quest 2 or Quest Pro?", "Zubba is made and tested for Quest 3 and Quest 3S. Other headsets aren't supported."],
     ["Do I need a PC to play?", "No. You download, install and play Zubba all on your Quest."],
     ["How do I play with friends?", "Everyone joins a public game automatically. To play only with friends, you all type the same room code, at the lobby board or the lobby computer. If the room doesn't exist yet, the code makes it. You need an internet connection to play online."],
-    ["Why does it ask for my microphone?", "That's for voice chat, so players near you can hear you."],
+    ["Why does it ask for my microphone?", "That's for voice chat, so players near you can hear you. In The Mimic mode, the monster can also repeat short things players said. Those clips are only kept while the round is on. They are never saved, and players you muted or blocked are never copied."],
     ["How do I move?", "Put your hands on the ground or a wall and push. Swing your arms to fling yourself. There's no joystick movement."],
     ["Can I turn the gore off?", "Yes. Press the menu button (the one with three lines) and touch GORE to turn blood and gore off or on. It only changes your game, not anyone else's."],
     ["Someone is being mean. What can I do?", "Press the menu button (three lines) to see everyone in your game. Touch MUTE to stop hearing them, BLOCK to hide them for good, or REPORT to tell us."],
-    ["Why can't I see my friend online?", "Online play only works between players on matching versions. Right now everyone needs v1.17 to play together, so make sure all your friends have downloaded the newest Zubba from this page."],
+    ["Why can't I see my friend online?", "Online play only works between players on matching versions. Right now everyone needs v1.18 to play together, so make sure all your friends have downloaded the newest Zubba from this page."],
     ["Is it safe for my headset?", "Yes. Play in a clear space, because you'll be swinging your arms a lot."]
   ];
   document.getElementById("qa").innerHTML = qa.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("");
