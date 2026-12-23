@@ -189,7 +189,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
         </a>
         <dl>
           <dt>Headsets</dt><dd>Meta Quest 3, Meta Quest 3S</dd>
-          <dt>File</dt><dd>Zubba.apk v1.16.1 (about 195 MB)</dd>
+          <dt>File</dt><dd>Zubba.apk v1.17 (about 218 MB)</dd>
           <dt>Price</dt><dd>Free</dd>
           <dt>Needs</dt><dd>Just your Quest and Wi-Fi</dd>
         </dl>
@@ -236,7 +236,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
     ["mines.jpg", "The mines", "Explore huge crystal caves. Get your first pickaxe free at the touch-screen shop, then mine gold and rare DIAMOND. Throw your ores into the grinder pit for BYTES, and spend them on levels, backpacks and dynamite. At level 10 a big door opens to an even bigger cave with emeralds and rare red ZUBBARITE. Monsters can't follow you into the mines.", "A big cave with glowing crystals, a mine cart on rails and the level 10 door at the back"],
     ["menu.jpg", "Mute, block and report", "Press the menu button (three lines) to open the game menu. Mute, block or report anyone in your game, and turn gore on or off. Blocked players stay blocked, and their names are hidden."],
     ["lobby.jpg", "Pick your name", "Everyone starts as ZUBBA plus a number. Walk up to the name computer in the lobby and type your own."],
-    ["loading.jpg", "Play online", "Start the game and you jump straight into a public game with up to 20 players. Talk to anyone near you with voice chat, or type a room code to play with just your friends."]
+    ["loading.jpg", "Play online", "Start the game and you jump straight into a public game with up to 20 players. Talk to anyone near you with voice chat, and your mouth opens as you speak. The louder you are, the wider it goes! You can also type a room code to play with just your friends."]
   ];
   document.getElementById("feat").innerHTML = feats.map(([img, t, d, alt]) =>
     `<article class="card"><div class="pic${img === "player.png" ? " cut" : ""}" style="background-image:url(screenshots/${img}?v=1161)" role="img" aria-label="${alt || t}"></div><div class="txt"><h3>${t}</h3><p>${d}</p></div></article>`).join("");
@@ -301,7 +301,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
     ["How do I move?", "Put your hands on the ground or a wall and push. Swing your arms to fling yourself. There's no joystick movement."],
     ["Can I turn the gore off?", "Yes. Press the menu button (the one with three lines) and touch GORE to turn blood and gore off or on. It only changes your game, not anyone else's."],
     ["Someone is being mean. What can I do?", "Press the menu button (three lines) to see everyone in your game. Touch MUTE to stop hearing them, BLOCK to hide them for good, or REPORT to tell us."],
-    ["Why can't I see my friend online?", "Online play only works between players on matching versions. Right now everyone needs v1.16.1 to play together, so make sure all your friends have downloaded the newest Zubba from this page."],
+    ["Why can't I see my friend online?", "Online play only works between players on matching versions. Right now everyone needs v1.17 to play together, so make sure all your friends have downloaded the newest Zubba from this page."],
     ["Is it safe for my headset?", "Yes. Play in a clear space, because you'll be swinging your arms a lot."]
   ];
   document.getElementById("qa").innerHTML = qa.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("");
