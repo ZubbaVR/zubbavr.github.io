@@ -44,7 +44,7 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 
 /* hero */
 .hero{position:relative;background:var(--deep);overflow:hidden}
-.hero .shot{position:absolute;inset:0;background:#0d0e0f center/cover no-repeat url(screenshots/loading.jpg?v=114)}
+.hero .shot{position:absolute;inset:0;background:#0d0e0f center/cover no-repeat url(screenshots/loading.jpg?v=1141)}
 .hero .shot::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(13,14,15,.95) 0%,rgba(13,14,15,.75) 42%,rgba(13,14,15,.05) 80%),linear-gradient(0deg,var(--deep) 0%,transparent 30%)}
 .hero .wrap{position:relative;min-height:min(84vh,760px);display:grid;align-content:center;padding:clamp(48px,8vw,110px) max(5vw,16px)}
 .hero h1{font-size:clamp(64px,12vw,150px);margin:0;color:var(--ink);text-shadow:0 6px 0 #000}
@@ -61,12 +61,12 @@ nav ul a:hover,nav ul a:focus-visible{color:var(--ink)}
 .card .txt{padding:18px 20px 20px}
 .card p{color:var(--dim);margin:0}
 .card .pic.cut{background-color:#4a5056;background-size:contain;background-image:radial-gradient(circle at 50% 60%,#6b737a,#3a3e42) !important}
-.card .pic.cut::before{content:"";display:block;height:100%;background:center/contain no-repeat url(screenshots/player.png?v=114)}
+.card .pic.cut::before{content:"";display:block;height:100%;background:center/contain no-repeat url(screenshots/player.png?v=1141)}
 
 /* monsters band */
 .danger{background:#1a1212;position:relative}
 .danger .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
-.danger .big{border-radius:14px;aspect-ratio:16/10;background:#0c0808 center/cover no-repeat url(screenshots/creeper.jpg?v=114);box-shadow:0 0 0 1px #3b2222,0 20px 60px rgba(224,65,58,.18)}
+.danger .big{border-radius:14px;aspect-ratio:16/10;background:#0c0808 center/cover no-repeat url(screenshots/creeper.jpg?v=1141);box-shadow:0 0 0 1px #3b2222,0 20px 60px rgba(224,65,58,.18)}
 .stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:22px}
 .stat{border-top:3px solid var(--red);padding-top:10px}
 .stat b{display:block;font-family:Bungee,Impact,sans-serif;font-size:clamp(30px,4vw,44px);font-weight:400;line-height:1}
@@ -236,7 +236,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
     ["loading.jpg", "Play online", "Start the game and you jump straight into a public game with up to 20 players. Talk to anyone near you with voice chat, or type a room code to play with just your friends."]
   ];
   document.getElementById("feat").innerHTML = feats.map(([img, t, d, alt]) =>
-    `<article class="card"><div class="pic${img === "player.png" ? " cut" : ""}" style="background-image:url(screenshots/${img}?v=114)" role="img" aria-label="${alt || t}"></div><div class="txt"><h3>${t}</h3><p>${d}</p></div></article>`).join("");
+    `<article class="card"><div class="pic${img === "player.png" ? " cut" : ""}" style="background-image:url(screenshots/${img}?v=1141)" role="img" aria-label="${alt || t}"></div><div class="txt"><h3>${t}</h3><p>${d}</p></div></article>`).join("");
 
   const shots = [
     ["facility.jpg", "The facility"],
@@ -262,7 +262,7 @@ footer .wrap{display:flex;gap:16px;justify-content:space-between;flex-wrap:wrap;
   ];
   const strip = document.getElementById("strip");
   strip.innerHTML = shots.map(([img, c, alt]) =>
-    `<figure><div class="ph" style="background-image:url(screenshots/${img}?v=114)" role="img" aria-label="${alt || c}"></div><figcaption>${c}</figcaption></figure>`).join("");
+    `<figure><div class="ph" style="background-image:url(screenshots/${img}?v=1141)" role="img" aria-label="${alt || c}"></div><figcaption>${c}</figcaption></figure>`).join("");
   const step = d => { const f = strip.querySelector("figure"); strip.scrollBy({ left: d * (f.offsetWidth + 16), behavior: "smooth" }); };
   document.getElementById("prev").addEventListener("click", () => step(-1));
   document.getElementById("next").addEventListener("click", () => step(1));
